@@ -5,13 +5,13 @@
 <!-- SPOTIFY:START -->
 | | Track | Artist | Played |
 |---|---|---|---|
-| <img src="https://i.scdn.co/image/ab67616d00004851a787f718fb485b66d6219247" width="40"> | [Be Alright](https://open.spotify.com/track/5qrSlOut2rNAWv3ubArkNy) | Dean Lewis | 01 Dec, 19:15 |
-| <img src="https://i.scdn.co/image/ab67616d00004851d17ae367f2c9b216e3a7daf4" width="40"> | [There You'll Be](https://open.spotify.com/track/5t2gSYVvBV9kH4t7Czertq) | Faith Hill | 01 Dec, 18:52 |
-| <img src="https://i.scdn.co/image/ab67616d000048512104ec6803bdd7acb20309bf" width="40"> | [Head Above Water](https://open.spotify.com/track/7gY3cyGcB2wnk2xDXiA0pe) | Avril Lavigne | 01 Dec, 18:49 |
-| <img src="https://i.scdn.co/image/ab67616d000048514e31e0d38b89b8fb239d4fbf" width="40"> | [They Don't Know About Us](https://open.spotify.com/track/6M31fPFCYB8Job3MCjjrDV) | One Direction | 01 Dec, 18:46 |
-| <img src="https://i.scdn.co/image/ab67616d000048514e31e0d38b89b8fb239d4fbf" width="40"> | [They Don't Know About Us](https://open.spotify.com/track/6M31fPFCYB8Job3MCjjrDV) | One Direction | 01 Dec, 18:46 |
+| <img src="https://i.scdn.co/image/ab67616d000048514110bfab1185fdfc9dfc2cf0" width="40"> | [Welcome To New York (Taylor's Version)](https://open.spotify.com/track/1hR8BSuEqPCCZfv93zzzz9) | Taylor Swift | 03 Dec, 19:40 |
+| <img src="https://i.scdn.co/image/ab67616d000048510b04da4f224b51ff86e0a481" width="40"> | [Electric Touch (feat. Fall Out Boy) (Taylor’s Version) (From The Vault)](https://open.spotify.com/track/4e3ZNTAV6PCrdYMUrUlMpQ) | Taylor Swift, Fall Out Boy | 03 Dec, 19:38 |
+| <img src="https://i.scdn.co/image/ab67616d000048519cdfb82f538cb0b96c6808d0" width="40"> | [End of the World](https://open.spotify.com/track/5SxahezRlC0saXbCALfB7c) | Miley Cyrus | 03 Dec, 19:33 |
+| <img src="https://i.scdn.co/image/ab67616d000048512d9c2a765c64cf2b191f2534" width="40"> | [Kau Yang Bertakhta](https://open.spotify.com/track/1D5h2JrXF1WmVzdpCN4Mx9) | Sarah Suhairi | 03 Dec, 18:48 |
+| <img src="https://i.scdn.co/image/ab67616d000048519247d47ca78b604341a27831" width="40"> | [Kekasih Abadi](https://open.spotify.com/track/4elYPAIM9Mu9noTprfMhLH) | Yusry, Lisa Surihani | 03 Dec, 18:35 |
 
-<sub>Last updated: 02 Dec 2026, 01:27 MYT</sub>
+<sub>Last updated: 04 Dec 2026, 10:01 MYT</sub>
 <!-- SPOTIFY:END -->
 
 ## 📊 GitHub Stats
