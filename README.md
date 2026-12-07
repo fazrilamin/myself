@@ -5,13 +5,13 @@
 <!-- SPOTIFY:START -->
 | | Track | Artist | Played |
 |---|---|---|---|
-| <img src="https://i.scdn.co/image/ab67616d000048514110bfab1185fdfc9dfc2cf0" width="40"> | [Welcome To New York (Taylor's Version)](https://open.spotify.com/track/1hR8BSuEqPCCZfv93zzzz9) | Taylor Swift | 03 Dec, 19:40 |
-| <img src="https://i.scdn.co/image/ab67616d000048510b04da4f224b51ff86e0a481" width="40"> | [Electric Touch (feat. Fall Out Boy) (Taylor’s Version) (From The Vault)](https://open.spotify.com/track/4e3ZNTAV6PCrdYMUrUlMpQ) | Taylor Swift, Fall Out Boy | 03 Dec, 19:38 |
-| <img src="https://i.scdn.co/image/ab67616d000048519cdfb82f538cb0b96c6808d0" width="40"> | [End of the World](https://open.spotify.com/track/5SxahezRlC0saXbCALfB7c) | Miley Cyrus | 03 Dec, 19:33 |
-| <img src="https://i.scdn.co/image/ab67616d000048512d9c2a765c64cf2b191f2534" width="40"> | [Kau Yang Bertakhta](https://open.spotify.com/track/1D5h2JrXF1WmVzdpCN4Mx9) | Sarah Suhairi | 03 Dec, 18:48 |
-| <img src="https://i.scdn.co/image/ab67616d000048519247d47ca78b604341a27831" width="40"> | [Kekasih Abadi](https://open.spotify.com/track/4elYPAIM9Mu9noTprfMhLH) | Yusry, Lisa Surihani | 03 Dec, 18:35 |
+| <img src="https://i.scdn.co/image/ab67616d00004851e787cffec20aa2a396a61647" width="40"> | [Daylight](https://open.spotify.com/track/1fzAuUVbzlhZ1lJAx9PtY6) | Taylor Swift | 07 Dec, 17:49 |
+| <img src="https://i.scdn.co/image/ab67616d00004851aadb13ae608f6af20528409b" width="40"> | [Really Don't Care](https://open.spotify.com/track/5vTPxzm4h2bY9rYyVrGEU5) | Demi Lovato, Cher Lloyd | 07 Dec, 16:13 |
+| <img src="https://i.scdn.co/image/ab67616d00004851f1d02a6cec967f8b6b78f76e" width="40"> | [Beauty And A Beat](https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7) | Justin Bieber, Nicki Minaj | 07 Dec, 15:51 |
+| <img src="https://i.scdn.co/image/ab67616d00004851e24cbbd5cef05ca77ec67df6" width="40"> | [Diamonds](https://open.spotify.com/track/1z9kQ14XBSN0r2v6fx4IdG) | Rihanna | 07 Dec, 15:47 |
+| <img src="https://i.scdn.co/image/ab67616d00004851d911e43123678e12f4eb2823" width="40"> | [出陣](https://open.spotify.com/track/4x9JFIsht1WWEv7go9vJcF) | Yasuharu Takanashi | 07 Dec, 15:43 |
 
-<sub>Last updated: 04 Dec 2026, 10:01 MYT</sub>
+<sub>Last updated: 07 Dec 2026, 17:53 MYT</sub>
 <!-- SPOTIFY:END -->
 
 ## 📊 GitHub Stats
