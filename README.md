@@ -5,13 +5,13 @@
 <!-- SPOTIFY:START -->
 | | Track | Artist | Played |
 |---|---|---|---|
-| <img src="https://i.scdn.co/image/ab67616d00004851e787cffec20aa2a396a61647" width="40"> | [Daylight](https://open.spotify.com/track/1fzAuUVbzlhZ1lJAx9PtY6) | Taylor Swift | 07 Dec, 17:49 |
-| <img src="https://i.scdn.co/image/ab67616d00004851aadb13ae608f6af20528409b" width="40"> | [Really Don't Care](https://open.spotify.com/track/5vTPxzm4h2bY9rYyVrGEU5) | Demi Lovato, Cher Lloyd | 07 Dec, 16:13 |
-| <img src="https://i.scdn.co/image/ab67616d00004851f1d02a6cec967f8b6b78f76e" width="40"> | [Beauty And A Beat](https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7) | Justin Bieber, Nicki Minaj | 07 Dec, 15:51 |
-| <img src="https://i.scdn.co/image/ab67616d00004851e24cbbd5cef05ca77ec67df6" width="40"> | [Diamonds](https://open.spotify.com/track/1z9kQ14XBSN0r2v6fx4IdG) | Rihanna | 07 Dec, 15:47 |
-| <img src="https://i.scdn.co/image/ab67616d00004851d911e43123678e12f4eb2823" width="40"> | [出陣](https://open.spotify.com/track/4x9JFIsht1WWEv7go9vJcF) | Yasuharu Takanashi | 07 Dec, 15:43 |
+| <img src="https://i.scdn.co/image/ab67616d0000485148abebbf2e0df3ccd1620ce1" width="40"> | [Setanggi Syurga](https://open.spotify.com/track/2YampEmQjn2E2gk0GwA8gg) | In-Team | 10 Dec, 19:00 |
+| <img src="https://i.scdn.co/image/ab67616d000048510219f8c5366bf5997b1a902b" width="40"> | [Bunga Kemboja](https://open.spotify.com/track/7sRARB34FC0QVOCojwW1UZ) | Iman Troye | 10 Dec, 18:56 |
+| <img src="https://i.scdn.co/image/ab67616d00004851557b5d6c7deef48cc29c35e3" width="40"> | [What's Up - Deep house](https://open.spotify.com/track/6YhIlnshCcseDlMNfzRgx6) | HARDMAX | 10 Dec, 18:41 |
+| <img src="https://i.scdn.co/image/ab67616d00004851795c9ba853f5a9f7a88b4e31" width="40"> | [Take Me Home, Country Roads - Original Version](https://open.spotify.com/track/1YYhDizHx7PnDhAhko6cDS) | John Denver | 10 Dec, 18:32 |
+| <img src="https://i.scdn.co/image/ab67616d000048510436e7b2f1dc434862bb8354" width="40"> | [Wake Me Up When September Ends](https://open.spotify.com/track/5pugSJ7chgFcXiUBgrZSYd) | Green Day | 10 Dec, 18:22 |
 
-<sub>Last updated: 07 Dec 2026, 17:53 MYT</sub>
+<sub>Last updated: 10 Dec 2026, 23:25 MYT</sub>
 <!-- SPOTIFY:END -->
 
 ## 📊 GitHub Stats
