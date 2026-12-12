@@ -5,13 +5,13 @@
 <!-- SPOTIFY:START -->
 | | Track | Artist | Played |
 |---|---|---|---|
-| <img src="https://i.scdn.co/image/ab67616d0000485148abebbf2e0df3ccd1620ce1" width="40"> | [Setanggi Syurga](https://open.spotify.com/track/2YampEmQjn2E2gk0GwA8gg) | In-Team | 10 Dec, 19:00 |
-| <img src="https://i.scdn.co/image/ab67616d000048510219f8c5366bf5997b1a902b" width="40"> | [Bunga Kemboja](https://open.spotify.com/track/7sRARB34FC0QVOCojwW1UZ) | Iman Troye | 10 Dec, 18:56 |
-| <img src="https://i.scdn.co/image/ab67616d00004851557b5d6c7deef48cc29c35e3" width="40"> | [What's Up - Deep house](https://open.spotify.com/track/6YhIlnshCcseDlMNfzRgx6) | HARDMAX | 10 Dec, 18:41 |
-| <img src="https://i.scdn.co/image/ab67616d00004851795c9ba853f5a9f7a88b4e31" width="40"> | [Take Me Home, Country Roads - Original Version](https://open.spotify.com/track/1YYhDizHx7PnDhAhko6cDS) | John Denver | 10 Dec, 18:32 |
-| <img src="https://i.scdn.co/image/ab67616d000048510436e7b2f1dc434862bb8354" width="40"> | [Wake Me Up When September Ends](https://open.spotify.com/track/5pugSJ7chgFcXiUBgrZSYd) | Green Day | 10 Dec, 18:22 |
+| <img src="https://i.scdn.co/image/ab67616d00004851d9a9ff59c1b85206e46f2774" width="40"> | [Intifada](https://open.spotify.com/track/1sF89FUJ9oxP1iPjLLHDlT) | Rabbani | 12 Dec, 22:23 |
+| <img src="https://i.scdn.co/image/ab67616d00004851557b5d6c7deef48cc29c35e3" width="40"> | [What's Up - Deep house](https://open.spotify.com/track/6YhIlnshCcseDlMNfzRgx6) | HARDMAX | 12 Dec, 19:19 |
+| <img src="https://i.scdn.co/image/ab67616d000048510219f8c5366bf5997b1a902b" width="40"> | [Bunga Kemboja](https://open.spotify.com/track/7sRARB34FC0QVOCojwW1UZ) | Iman Troye | 12 Dec, 18:46 |
+| <img src="https://i.scdn.co/image/ab67616d00004851c6af5ffa661a365b77df6ef6" width="40"> | [Save Your Tears (with Ariana Grande) (Remix)](https://open.spotify.com/track/37BZB0z9T8Xu7U3e65qxFy) | The Weeknd, Ariana Grande | 12 Dec, 18:42 |
+| <img src="https://i.scdn.co/image/ab67616d00004851919355f30dc8025bae984a34" width="40"> | [Optimist](https://open.spotify.com/track/05F13WqFyTc3a6cqbBkJ0J) | Crash Adams | 12 Dec, 18:39 |
 
-<sub>Last updated: 10 Dec 2026, 23:25 MYT</sub>
+<sub>Last updated: 12 Dec 2026, 23:38 MYT</sub>
 <!-- SPOTIFY:END -->
 
 ## 📊 GitHub Stats
