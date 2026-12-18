@@ -5,13 +5,13 @@
 <!-- SPOTIFY:START -->
 | | Track | Artist | Played |
 |---|---|---|---|
-| <img src="https://i.scdn.co/image/ab67616d00004851ef62f8ac7c35cb630f4ed036" width="40"> | [Turn the Lights Off](https://open.spotify.com/track/5FIt1Q7DWCMrl1dwfgAwJs) | Dj Quba, Sandra K, ISHNLV | 13 Dec, 14:18 |
-| <img src="https://i.scdn.co/image/ab67616d00004851557b5d6c7deef48cc29c35e3" width="40"> | [What's Up - Deep house](https://open.spotify.com/track/6YhIlnshCcseDlMNfzRgx6) | HARDMAX | 13 Dec, 13:07 |
-| <img src="https://i.scdn.co/image/ab67616d00004851e0563d65e1ca06cfcb3a7e0c" width="40"> | [Esok Masih Ada](https://open.spotify.com/track/37CfvP88jX4PUd6A8FjYue) | Hannah Delisha | 13 Dec, 12:56 |
-| <img src="https://i.scdn.co/image/ab67616d00004851e0563d65e1ca06cfcb3a7e0c" width="40"> | [Esok Masih Ada](https://open.spotify.com/track/37CfvP88jX4PUd6A8FjYue) | Hannah Delisha | 13 Dec, 12:40 |
-| <img src="https://i.scdn.co/image/ab67616d00004851a9d603a3086681237ea56a4e" width="40"> | [Bahagia](https://open.spotify.com/track/07UXWILRJEZJSGXr5PO1J5) | Eza Edmond | 13 Dec, 12:29 |
+| <img src="https://i.scdn.co/image/ab67616d00004851462f8da0c1d1835d76f6ced4" width="40"> | [Nyawa & Raga](https://open.spotify.com/track/22aybnwux7jQ7jaHgTsiZS) | Sarah Suhairi | 18 Dec, 14:39 |
+| <img src="https://i.scdn.co/image/ab67616d000048517cf9ba18c8bdab73e19a6078" width="40"> | [Sesal Mendua](https://open.spotify.com/track/1uTodE3QncF2CWHmipU11w) | Klangit | 18 Dec, 14:35 |
+| <img src="https://i.scdn.co/image/ab67616d00004851219f2aacaa16ab2dbf009272" width="40"> | [Pematah Hati](https://open.spotify.com/track/0NXpqHfde4FTBF6O1Cvq4U) | Nabila Razali | 18 Dec, 14:31 |
+| <img src="https://i.scdn.co/image/ab67616d000048512eca90c16f56c552c027fd21" width="40"> | [Senyum](https://open.spotify.com/track/3Rd26vmVdjxcSxWrYqsHzx) | Aziz Harun | 18 Dec, 14:28 |
+| <img src="https://i.scdn.co/image/ab67616d00004851ae4f1868ec32b657aa68b0ca" width="40"> | [Bawaku Pergi](https://open.spotify.com/track/3gnWZtlLKqYQeBPuFDwFbd) | Zizan Razak, Kaka Azraff | 18 Dec, 14:24 |
 
-<sub>Last updated: 14 Dec 2026, 23:44 MYT</sub>
+<sub>Last updated: 18 Dec 2026, 14:41 MYT</sub>
 <!-- SPOTIFY:END -->
 
 ## 📊 GitHub Stats
