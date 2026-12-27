@@ -5,13 +5,13 @@
 <!-- SPOTIFY:START -->
 | | Track | Artist | Played |
 |---|---|---|---|
-| <img src="https://i.scdn.co/image/ab67616d0000485103dadde4d9d305c1c3e0d91c" width="40"> | [Breakaway](https://open.spotify.com/track/61Qhe2mHSLhUE04QeK4lkD) | Kelly Clarkson | 24 Dec, 08:32 |
-| <img src="https://i.scdn.co/image/ab67616d0000485122c9603ee340871ca412adde" width="40"> | [Sampai Ke Hari Tua](https://open.spotify.com/track/5tHorpjAhmQBpLSz4TZVkn) | Aizat Amdan | 24 Dec, 08:28 |
-| <img src="https://i.scdn.co/image/ab67616d0000485100decb1864fc551804e9b372" width="40"> | [Mara Bahaya](https://open.spotify.com/track/3WUuQdkmzqg9i3HYaKbfc6) | Pop Shuvit | 24 Dec, 08:25 |
-| <img src="https://i.scdn.co/image/ab67616d00004851d7812467811a7da6e6a44902" width="40"> | [Opalite](https://open.spotify.com/track/3yWuTOYDztXjZxdE2cIRUa) | Taylor Swift | 24 Dec, 08:20 |
-| <img src="https://i.scdn.co/image/ab67616d00004851d911e43123678e12f4eb2823" width="40"> | [出陣](https://open.spotify.com/track/4x9JFIsht1WWEv7go9vJcF) | Yasuharu Takanashi | 24 Dec, 08:10 |
+| <img src="https://i.scdn.co/image/ab67616d0000485109fc2936525fc269032451c9" width="40"> | [Unstoppable](https://open.spotify.com/track/1yvMUkIOTeUNtNWlWRgANS) | Sia | 24 Dec, 20:40 |
+| <img src="https://i.scdn.co/image/ab67616d000048514e31e0d38b89b8fb239d4fbf" width="40"> | [Kiss You](https://open.spotify.com/track/4My8w8AA1JpG6E5SiAPvJL) | One Direction | 24 Dec, 20:40 |
+| <img src="https://i.scdn.co/image/ab67616d000048519900b995cd1a81c35c574ab0" width="40"> | [Price Tag](https://open.spotify.com/track/5mvKuE9Lf9ARVXVXA32kK9) | Jessie J, B.o.B | 24 Dec, 19:31 |
+| <img src="https://i.scdn.co/image/ab67616d0000485109c22c90618157f4e1e71a04" width="40"> | [Avengers Doomsday Theme - Extended Version](https://open.spotify.com/track/21SYNcGRy6dbH95NzsMYd7) | Ayhan Music | 24 Dec, 19:22 |
+| <img src="https://i.scdn.co/image/ab67616d0000485109c22c90618157f4e1e71a04" width="40"> | [Avengers Doomsday Theme - Extended Version](https://open.spotify.com/track/21SYNcGRy6dbH95NzsMYd7) | Ayhan Music | 24 Dec, 19:02 |
 
-<sub>Last updated: 24 Dec 2026, 15:28 MYT</sub>
+<sub>Last updated: 27 Dec 2026, 15:19 MYT</sub>
 <!-- SPOTIFY:END -->
 
 ## 📊 GitHub Stats
