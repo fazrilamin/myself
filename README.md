@@ -5,13 +5,13 @@
 <!-- SPOTIFY:START -->
 | | Track | Artist | Played |
 |---|---|---|---|
-| <img src="https://i.scdn.co/image/ab67616d0000485109fc2936525fc269032451c9" width="40"> | [Unstoppable](https://open.spotify.com/track/1yvMUkIOTeUNtNWlWRgANS) | Sia | 24 Dec, 20:40 |
-| <img src="https://i.scdn.co/image/ab67616d000048514e31e0d38b89b8fb239d4fbf" width="40"> | [Kiss You](https://open.spotify.com/track/4My8w8AA1JpG6E5SiAPvJL) | One Direction | 24 Dec, 20:40 |
-| <img src="https://i.scdn.co/image/ab67616d000048519900b995cd1a81c35c574ab0" width="40"> | [Price Tag](https://open.spotify.com/track/5mvKuE9Lf9ARVXVXA32kK9) | Jessie J, B.o.B | 24 Dec, 19:31 |
-| <img src="https://i.scdn.co/image/ab67616d0000485109c22c90618157f4e1e71a04" width="40"> | [Avengers Doomsday Theme - Extended Version](https://open.spotify.com/track/21SYNcGRy6dbH95NzsMYd7) | Ayhan Music | 24 Dec, 19:22 |
-| <img src="https://i.scdn.co/image/ab67616d0000485109c22c90618157f4e1e71a04" width="40"> | [Avengers Doomsday Theme - Extended Version](https://open.spotify.com/track/21SYNcGRy6dbH95NzsMYd7) | Ayhan Music | 24 Dec, 19:02 |
+| <img src="https://i.scdn.co/image/ab67616d000048514faf6e667de8c94ad844361e" width="40"> | [Can't Help Falling In Love With You](https://open.spotify.com/track/7kGiOCt0ykF3HNGlRcNdkW) | TWOPILOTS, Forever Kids. | 31 Dec, 17:07 |
+| <img src="https://i.scdn.co/image/ab67616d000048514e5df11b17b2727da2b718d8" width="40"> | [See You Again (feat. Charlie Puth)](https://open.spotify.com/track/2JzZzZUQj3Qff7wapcbKjc) | Wiz Khalifa, Charlie Puth | 31 Dec, 16:53 |
+| <img src="https://i.scdn.co/image/ab67616d000048517e7e5dd9d1ab19fcded8a17f" width="40"> | [Set Fire to the Rain](https://open.spotify.com/track/73CMRj62VK8nUS4ezD2wvi) | Adele | 31 Dec, 16:49 |
+| <img src="https://i.scdn.co/image/ab67616d00004851aa16162c83c19d587a3bfa45" width="40"> | [Love The Way You Lie (Part II) - Pt. 2](https://open.spotify.com/track/4aPRuTsiG7B4owTTF8Dm3U) | Rihanna, Eminem | 31 Dec, 16:45 |
+| <img src="https://i.scdn.co/image/ab67616d000048511e53ce54291cab5cec687df5" width="40"> | [Anugerah Terindah](https://open.spotify.com/track/0hVu3n7V6Q2MINAgHlQJA7) | Black | 31 Dec, 16:41 |
 
-<sub>Last updated: 29 Dec 2026, 16:23 MYT</sub>
+<sub>Last updated: 01 Jan 2027, 16:28 MYT</sub>
 <!-- SPOTIFY:END -->
 
 ## 📊 GitHub Stats
